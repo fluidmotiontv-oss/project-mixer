@@ -1,0 +1,6 @@
+{
+  "name": "Project Mixer",
+  "description": "A dashboard to mix and combine various AI project concepts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
